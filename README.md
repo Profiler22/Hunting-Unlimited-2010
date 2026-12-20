@@ -5,11 +5,14 @@ Currently have the main file built that allows the game to read mods that are pu
 
 Current MODS: (Finished and Being Worked On)
 
+Mod Menu (100% Complete)
+Designed to add an extra menu in the options tab that will automatically list all of the mods currently in the mods file.
+
 QoL (Quality of Life - 95% complete)
 Allows you to skip intro scene to free hunts, removes the initial loading screens at the beginning of the game, walking is faster and you walk straight instead of slightly off to the side, better atv (faster, more torque, improved suspension so it rides over bumps and hills a lot better, also you can press H to flip it back on it's wheels), added an "Invincible" mode that just disables dying from going into to deep of water and from the atv rolling, grass distance is increased dramatically along with it having a nice sway to it so the world feels more alive, also the trees have the same bit of sway to the leaves and the tops. (still need to add an option for bushes to have a small amount of movement)
 
-Multiplayer (in very early development - 2%)
-Currently have a ghost atv that is offset from the player that mimics every move you make, haven't been able to do this while on foot with another actual hunter model, but have been able to replicate the atv being offset about 3 meters from the player and following you around. 
+Multiplayer (in very early development - 25%)
+Currently have 2 pcs on the same wifi that connect and can see each other's hunter model. They both walk, run, crouch, crawl, and drive atv's, shooting is currently in progress and we have it so the player that joins can shoot at animals and it registers as a hit. Animal animations are still a work in progress along with the gun animations, sounds transferring from the joined pc to the host, along with there being no collision with the atv's. 
 (The end goal is to be able to have a multiplayer mod that would allow players to join through Steam, but again this is just a very early concept and no "real" progress has been made at the moment)
 
 Possible Story/Campaign Mode (not yet started - 0%)
