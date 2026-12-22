@@ -5,6 +5,8 @@ Currently have the main file built that allows the game to read mods that are pu
 
 Current MODS: (Finished and Being Worked On)
 
+**_ALL MODS ARE LISTED UNDER THE RELEASES TAB, BUT YOU MUST HAVE THE MOD LAUNCHER TO RUN ANY OF THEM_**
+
 **_Mod Launcher_** (100% Complete)
 Allows for mods to simply be dropped into a Mods folder within the main game file. Automatically adds an extra menu in the options tab that will automatically list all of the mods currently in the mods file.
 
