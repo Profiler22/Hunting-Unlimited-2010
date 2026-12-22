@@ -8,7 +8,7 @@ Current MODS: (Finished and Being Worked On)
 Mod Launcher (100% Complete)
 Allows for mods to simply be dropped into a Mods folder within the main game file. Automatically adds an extra menu in the options tab that will automatically list all of the mods currently in the mods file.
 
-QoL (Quality of Life - 100% complete)
+Quality of Life (100% complete)
 Allows you to skip intro scene to free hunts, removes the initial loading screens at the beginning of the game, walking is faster and you walk straight instead of slightly off to the side, better atv (faster, more torque, improved suspension so it rides over bumps and hills a lot better, also you can press H to flip it back on it's wheels), added an "Invincible" mode that just disables dying from going into to deep of water and from the atv rolling, grass distance is increased dramatically along with it having a nice sway to it so the world feels more alive, also the trees have the same bit of sway to the leaves and the bushes as well (the tree, bushes, and grass sway needs NVX 2 or NVX 3 setting in your graphics settings in order for the sway to work, it may also work on other settings, it just depends on your pc). Also added in a fix for newer NVIDIA graphics cards that fixes the weird black flashes when on the NVX 2 or NVX 3 settings.
 
 Multiplayer (in very early development - 25%)
