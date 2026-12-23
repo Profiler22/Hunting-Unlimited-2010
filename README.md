@@ -19,9 +19,8 @@ Allows you to skip intro scene to free hunts, removes the initial loading screen
 Allows the guns to shoot much further and the range finders now show the yardage up to 3800yds before saying "Out of Range"
 Bullet cam now lasts up to 2500yds with it ramping up it's speed to 10x normal speed before slowing back down to 1x normal speed 100yds before impact.
 
-**_Multiplayer_** (in very early development - 45%)
-Currently have 2 pcs on the same wifi that connect and can see each other's hunter model. They both walk, run, crouch, crawl, and drive atv's, shooting is currently in progress and we have it so the player that joins can shoot at animals and it registers as a hit. Animal animations are still a work in progress along with the gun animations, sounds transferring from the joined pc to the host, along with there being no collision with the atv's. 
-(The end goal is to be able to have a multiplayer mod that would allow players to join through Steam, but again this is just a very early concept and no "real" progress has been made at the moment)
+**_Multiplayer_** (Coming Along Well - 80%)
+Currently able to connect Via steam and 2 players can hunt, drive, shoot, and whatever else you want to do. The core stuff is over like seeing each other and animals and atv's, but it doesn't show what the other player is holding or if they have a gun in their hand.
 
 **_Possible Story/Campaign Mode_** (not yet started - 0%)
 A mod that would make you start in say Oregon, with a very basic gun and you would have to hunt to earn money and then be able to spend that money somewhere with in the game. There would also be a way to save your progress within a map (blinds you place or stands, atv being left somewhere would stay there). There would be tasks that you would have to do to unlock the ability to buy certain weapons (example: bag 3 Whitetail Bucks to unlock a .308), you would also need to buy all of your gear, ammo, transportation, possibly have an option where you could skip time/sleep if you have a ground blind. There would also be missions that would pay you money to complete. This is also where multiplayer would really come in, cause you could join each others campaigns and help each other complete missions. Eventually you could unlock different maps and travel to each one without having to go back to the main menu.
